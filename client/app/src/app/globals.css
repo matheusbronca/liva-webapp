@@ -1,0 +1,41 @@
+@import "tailwindcss";
+
+@theme {
+  --color-primary-50: oklch(0.9945 0.0125 126.36);
+  --color-primary-100: oklch(0.984 0.0247 124.25);
+  --color-primary-200: oklch(0.9686 0.0481 125.07);
+  --color-primary-300: oklch(0.9562 0.0737 125.04);
+  --color-primary-400: oklch(0.9418 0.0965 125.68);
+  --color-primary-500: oklch(0.9277 0.1197 126.1);
+  --color-primary-600: oklch(0.7491 0.0955 126.44);
+  --color-primary-700: oklch(0.5574 0.0674 125.68);
+  --color-primary-800: oklch(0.3486 0.0398 125.76);
+  --color-primary-900: oklch(0.2059 0.0182 127.41);
+
+  --color-secondary-50: oklch(0.9646 0.0157 177.09);
+  --color-secondary-100: oklch(0.9238 0.0308 178.88);
+  --color-secondary-200: oklch(0.8492 0.0603 178.86);
+  --color-secondary-300: oklch(0.7772 0.0868 176.66);
+  --color-secondary-400: oklch(0.7086 0.1083 174.87);
+  --color-secondary-500: oklch(0.6452 0.121 171.16);
+  --color-secondary-600: oklch(0.5246 0.0972 171.33);
+  --color-secondary-700: oklch(0.3964 0.0719 171.7);
+  --color-secondary-800: oklch(0.2539 0.0417 174.07);
+  --color-secondary-900: oklch(0.162 0.0238 174.68);
+
+  --animate-fadeIn: fadeIn 0.3s ease-out forwards;
+
+  @keyframes fadeIn {
+    0% {
+      opacity: 0;
+    }
+
+    100% {
+      opacity: 100;
+    }
+  }
+}
+
+::selection {
+  @apply bg-secondary-500/30;
+}
